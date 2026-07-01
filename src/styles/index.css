@@ -1,0 +1,54 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Inter+Tight:wght@500;600;700&display=swap');
+
+@import 'tailwindcss';
+@source '../**/*.{js,ts,jsx,tsx}';
+@import 'tw-animate-css';
+
+@theme {
+  --color-background: #0B0B0F;
+  --color-muted: #0F172A;
+  --color-card: #1A1A22;
+  --color-border: #2A2A35;
+  --color-input: #2A2A35;
+  --color-primary: #7C5CFF;
+  --color-primary-hover: #5A3EFF;
+  --color-ring: #7C5CFF;
+  --color-secondary: #3B82F6;
+  --color-success: #22C55E;
+  --color-accent: #FF2D7A;
+  --color-foreground: #E5E7EB;
+  --color-muted-foreground: #9CA3AF;
+  --color-card-foreground: #E5E7EB;
+  --color-popover-foreground: #E5E7EB;
+  --color-primary-foreground: #FFFFFF;
+  --color-secondary-foreground: #FFFFFF;
+  --color-success-foreground: #FFFFFF;
+  --color-accent-foreground: #FFFFFF;
+  --color-destructive-foreground: #FFFFFF;
+  --color-popover: #1A1A22;
+  --color-destructive: #EF4444;
+  --radius-lg: 1rem;
+  --radius-md: 0.75rem;
+  --radius-sm: 0.5rem;
+  --font-sans: 'Inter', system-ui, sans-serif;
+  --font-heading: 'Inter Tight', 'Inter', system-ui, sans-serif;
+}
+
+* { border-color: var(--color-border); }
+
+body {
+  background: var(--color-background);
+  color: var(--color-foreground);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,h2,h3,h4,h5,h6 {
+  font-family: var(--font-heading);
+  font-weight: 600;
+  color: var(--color-foreground);
+}
+
+html { scroll-behavior: smooth; }
+
+button, a, [role="button"] { cursor: pointer !important; }
